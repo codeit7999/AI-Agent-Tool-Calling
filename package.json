@@ -1,0 +1,17 @@
+{
+  "name": "ai-agent-toolcalling",
+  "version": "1.0.0",
+  "description": "A minimal AI agent that uses OpenAI tool-calling to decide which functions to run.",
+  "type": "module",
+  "scripts": {
+    "agent": "tsx src/agent.ts"
+  },
+  "dependencies": {
+    "openai": "^4.56.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "tsx": "^4.16.0",
+    "typescript": "^5.5.0"
+  }
+}
